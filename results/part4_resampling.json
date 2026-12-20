@@ -1,0 +1,36 @@
+{
+ "runs": [
+  {
+   "U": 1,
+   "jump": 1,
+   "unet_calls": 250,
+   "seconds": 69.8,
+   "seam": {
+    "center": 0.268,
+    "right": 0.172
+   },
+   "mse_hole": {
+    "center": 0.471,
+    "right": 0.656
+   }
+  },
+  {
+   "U": 10,
+   "jump": 10,
+   "unet_calls": 2410,
+   "seconds": 689.4,
+   "seam": {
+    "center": 0.219,
+    "right": 0.148
+   },
+   "mse_hole": {
+    "center": 0.777,
+    "right": 1.227
+   }
+  }
+ ],
+ "seam_original": {
+  "center": 0.15800000727176666,
+  "right": 0.09000000357627869
+ }
+}
